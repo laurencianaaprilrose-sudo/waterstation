@@ -1,0 +1,3 @@
+<FilesMatch "^(sms_log\.txt|sms_config\.php|database\.sql|migrate_sms\.sql)$">
+  Require all denied
+</FilesMatch>
